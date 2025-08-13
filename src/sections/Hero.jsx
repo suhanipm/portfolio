@@ -6,7 +6,7 @@ import avatar from '../assets/profile.svg'
 const Hero = () => {
   return (
     <section id="home">
-      <div className="container" style={{ display: 'grid', gap: 20, alignItems: 'center' }}>
+      <div className="container" style={{ display: 'grid', gap: 20, alignItems: 'center',marginTop:60 }}>
         <motion.img
           src={avatar}
           alt="Profile"

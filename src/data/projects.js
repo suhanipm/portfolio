@@ -2,7 +2,7 @@
 export const projects = [
   {
     title: 'Connectify -College exclusive social media platform',
-    img: '/src/assets/project1.svg',
+    img: '/src/assets/Picture1.png',
     tech: ['MongoDB','React', 'Express.js', 'Node.js'],
     desc: 'End-to-end system to manage menu, orders, and admin dashboards.',
     repo: 'https://github.com/suhanipm/connectify_admin'
