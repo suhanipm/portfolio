@@ -11,7 +11,7 @@ const Hero = () => {
         <div>
           <h1 className="title">Hi, I'm Suhani — Frontend Developer</h1>
           <p className="muted">
-            I build clean, fast, responsive web apps using React, JavaScript, and modern tooling.
+            I build clean, fast, responsive websites using React, JavaScript, and modern tooling.
             I love turning ideas into delightful user experiences.
           </p>
           <div style={{ display: 'flex', gap: 12, marginTop: 16 }}>

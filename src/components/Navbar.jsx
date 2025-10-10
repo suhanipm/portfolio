@@ -9,17 +9,15 @@ const Navbar = ({ theme, setTheme }) => {
     { href: '#projects', label: 'Projects' },
     { href: '#skills', label: 'Skills' },
     { href: '#resume', label: 'Resume' },
-    { href: '#contact', label: 'Contact' },
   ]
   return (
     <nav className="nav">
       <div className="nav-inner">
-        <a href="#home" style={{ fontWeight: 800, letterSpacing: '.4px' }}>Suhani PM</a>
         <div className="links">
           {links.map(l => (
             <a key={l.href} href={l.href} className="chip">{l.label}</a>
           ))}
-          <a className="chip" href="https://github.com/suhanipm" target="_blank" rel="noreferrer">
+          <a className="chip" href="https://github.com/suhanipm" target="_blank" rel="noreferrer" style={{ height: '10px' }}>
             <FaGithub aria-label="GitHub" />
           </a>
           <a className="chip" href="https://www.linkedin.com/in/suhani123/" target="_blank" rel="noreferrer">

@@ -11,7 +11,7 @@ export const projects = [
   },
   {
     title: 'Portfolio Website',
-    img: '/src/assets/project2.svg',
+    img: '/src/assets/Screenshot 2025-10-10 222118.png',
     tech: ['React', 'Vite', 'CSS'],
     desc: 'Minimal, fast portfolio with dark/light mode and smooth animations.',
     repo: 'https://github.com/suhanipm/portfolio',
