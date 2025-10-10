@@ -15,7 +15,7 @@ export const projects = [
     tech: ['React', 'Vite', 'CSS'],
     desc: 'Minimal, fast portfolio with dark/light mode and smooth animations.',
     repo: 'https://github.com/suhanipm/portfolio',
-    demo: 'https://your-portfolio-link.vercel.app'
+    demo: 'https://portfolio-bg9m.vercel.app/'
   },
    {
     title: 'Quiz Quest - Quiz App',
