@@ -1,7 +1,11 @@
+import connectifyImg from "../assets/Picture1.png";
+import portfolioImg from "../assets/Screenshot 2025-10-10 222118.png";
+import quizImg from "../assets/quizapp.png";
+
 export const projects = [
   {
     title: "Connectify",
-    img: "/src/assets/Picture1.png",
+    img: connectifyImg,
     tech: [
       "React",
       "Node.js",
@@ -18,7 +22,7 @@ export const projects = [
 
   {
     title: "Portfolio Website",
-    img: "/src/assets/Screenshot 2025-10-10 222118.png",
+    img: portfolioImg,
     tech: [
       "React",
       "Vite",
@@ -33,7 +37,7 @@ export const projects = [
 
   {
     title: "Quiz Quest",
-    img: "/src/assets/quizapp.png",
+    img: quizImg,
     tech: [
       "React",
       "JavaScript",
