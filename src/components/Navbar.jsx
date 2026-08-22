@@ -1,35 +1,93 @@
-
-import React from 'react'
-import { FaMoon, FaSun, FaGithub, FaLinkedin } from 'react-icons/fa'
+import React, { useEffect, useState } from "react";
+import {
+  FaMoon,
+  FaSun,
+  FaGithub,
+  FaLinkedin,
+  FaArrowRight,
+} from "react-icons/fa";
 
 const Navbar = ({ theme, setTheme }) => {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   const links = [
-    { href: '#home', label: 'Home' },
-    { href: '#about', label: 'About' },
-    { href: '#projects', label: 'Projects' },
-    { href: '#skills', label: 'Skills' },
-    { href: '#resume', label: 'Resume' },
-  ]
+    { href: "#home", label: "Home" },
+    { href: "#about", label: "About" },
+    { href: "#experience", label: "Experience" },
+    { href: "#projects", label: "Work" },
+    { href: "#skills", label: "Skills" },
+  ];
+
   return (
-    <nav className="nav">
+    <nav className={`nav ${scrolled ? "nav-scrolled" : ""}`}>
       <div className="nav-inner">
-        <div className="links">
-          {links.map(l => (
-            <a key={l.href} href={l.href} className="chip">{l.label}</a>
+
+        <a href="#home" className="logo">
+          <span className="logo-mark">S</span>
+          <span className="logo-name">SUHANI</span>
+        </a>
+
+        <div className="nav-links">
+          {links.map((link) => (
+            <a key={link.href} href={link.href}>
+              {link.label}
+            </a>
           ))}
-          <a className="chip" href="https://github.com/suhanipm" target="_blank" rel="noreferrer" style={{ height: '10px' }}>
-            <FaGithub aria-label="GitHub" />
+        </div>
+
+        <div className="nav-actions">
+
+          <a
+            href="https://github.com/suhanipm"
+            target="_blank"
+            rel="noreferrer"
+            className="nav-icon"
+            aria-label="GitHub"
+          >
+            <FaGithub />
           </a>
-          <a className="chip" href="https://www.linkedin.com/in/suhani123/" target="_blank" rel="noreferrer">
-            <FaLinkedin aria-label="LinkedIn" />
+
+          <a
+            href="https://www.linkedin.com/in/suhani123/"
+            target="_blank"
+            rel="noreferrer"
+            className="nav-icon"
+            aria-label="LinkedIn"
+          >
+            <FaLinkedin />
           </a>
-          <button className="chip" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')} aria-label="Toggle theme">
-            {theme === 'light' ? <FaMoon /> : <FaSun />}
+
+          <button
+            className="theme-toggle"
+            onClick={() =>
+              setTheme(theme === "light" ? "dark" : "light")
+            }
+            aria-label="Toggle theme"
+          >
+            <span>
+              {theme === "light" ? <FaMoon /> : <FaSun />}
+            </span>
           </button>
+
+          <a href="#contact" className="nav-contact">
+            Let's talk
+            <FaArrowRight />
+          </a>
+
         </div>
       </div>
     </nav>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

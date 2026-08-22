@@ -1,12 +1,23 @@
-
-import React from 'react'
+import React from "react";
 
 const Footer = () => {
   return (
-    <footer>
-      © {new Date().getFullYear()} Suhani M • Built with React + Vite • Deployed on Vercel
-    </footer>
-  )
-}
+    <footer className="footer">
 
-export default Footer
+      <div className="footer-logo">
+        SUHANI<span>.</span>
+      </div>
+
+      <p>
+        Designed & built with React.
+      </p>
+
+      <span>
+        © {new Date().getFullYear()} Suhani
+      </span>
+
+    </footer>
+  );
+};
+
+export default Footer;
