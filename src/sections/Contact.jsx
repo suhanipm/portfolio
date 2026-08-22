@@ -12,10 +12,6 @@ const Contact = () => {
 
       <div className="contact-glow" />
 
-      <span className="section-number">
-        06 — CONTACT
-      </span>
-
       <h2>
         Let's build
         <br />

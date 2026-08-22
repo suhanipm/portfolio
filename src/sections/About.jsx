@@ -40,7 +40,7 @@ const About = () => {
 
       <div className="section-heading">
 
-        <span className="section-number">01 — ABOUT</span>
+        
 
         <h2>
           More than

@@ -12,7 +12,7 @@ const Experience = () => {
     <section id="experience" className="section experience-section">
 
       <div className="section-heading">
-        <span className="section-number">02 — EXPERIENCE</span>
+       
 
         <h2>
           Real-world
@@ -56,7 +56,7 @@ const Experience = () => {
           </div>
 
           <div className="experience-duration">
-            <span>04 MONTHS</span>
+         
             <small>Industry Experience</small>
           </div>
 
@@ -98,8 +98,8 @@ const Experience = () => {
             </span>
 
             <div className="stack-list">
-              <span>React</span>
-              <span>JavaScript</span>
+              <span>Angular</span>
+              <span>TypeScript</span>
               <span>Node.js</span>
               <span>Express.js</span>
               <span>MongoDB</span>

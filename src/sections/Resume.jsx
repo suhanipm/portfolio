@@ -10,10 +10,6 @@ const Resume = () => {
 
         <div>
 
-          <span className="section-number">
-            05 — RESUME
-          </span>
-
           <h2>
             Want the
             <br />

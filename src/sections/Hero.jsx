@@ -167,11 +167,6 @@ const Hero = () => {
 
       </div>
 
-      <a href="#about" className="scroll-indicator">
-        <span>SCROLL TO EXPLORE</span>
-        <FaArrowDown />
-      </a>
-
     </section>
   );
 };

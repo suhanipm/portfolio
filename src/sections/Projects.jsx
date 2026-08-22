@@ -9,7 +9,7 @@ const Projects = () => {
 
       <div className="section-heading projects-heading">
 
-        <span className="section-number">03 — SELECTED WORK</span>
+        
 
         <h2>
           Things I've
@@ -91,18 +91,20 @@ const Projects = () => {
 
               <div className="project-image-glow" />
 
-              <div className="project-image-card">
+             <div className="project-image-card">
 
-                <img
-                  src={project.img}
-                  alt={project.title}
-                />
+  <a
+    href={project.demo}
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src={project.img}
+      alt={project.title}
+    />
+  </a>
 
-                <div className="image-overlay">
-                  <span>VIEW PROJECT ↗</span>
-                </div>
-
-              </div>
+</div>
 
             </div>
 

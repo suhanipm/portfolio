@@ -97,9 +97,6 @@ const Skills = () => {
 
       <div className="section-heading">
 
-        <span className="section-number">
-          04 — TOOLKIT
-        </span>
 
         <h2>
           My digital
@@ -198,22 +195,6 @@ const Skills = () => {
 
           </motion.div>
         ))}
-
-      </div>
-
-      <div className="skills-bottom-message">
-
-        <span className="message-symbol">✦</span>
-
-        <div>
-          <strong>
-            Always learning. Always building.
-          </strong>
-
-          <p>
-            Exploring new technologies to create better digital experiences.
-          </p>
-        </div>
 
       </div>
 
